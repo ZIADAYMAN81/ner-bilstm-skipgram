@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+         LOC      0.793     0.854     0.822      1660
+        MISC      0.714     0.682     0.698       702
+         ORG      0.664     0.784     0.719      1660
+         PER      0.870     0.822     0.845      1595
+
+   micro avg      0.761     0.803     0.781      5617
+   macro avg      0.760     0.786     0.771      5617
+weighted avg      0.767     0.803     0.783      5617
