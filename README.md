@@ -1,5 +1,7 @@
 # Named Entity Recognition with a BiLSTM and Custom Skip-gram Embeddings
 
+[![tests](https://github.com/ZIADAYMAN81/ner-bilstm-skipgram/actions/workflows/tests.yml/badge.svg)](https://github.com/ZIADAYMAN81/ner-bilstm-skipgram/actions/workflows/tests.yml)
+
 > Natural Language Processing coursework, The British University in Egypt, 2026. Author: Ziad Ayman.
 
 A named entity recogniser that finds **people, organisations, locations and other names** in English text. It is trained on the **CoNLL-2003** benchmark with word embeddings learned from scratch (Skip-gram Word2Vec) and a two-layer **bidirectional LSTM** tagger in TensorFlow/Keras.
@@ -59,3 +61,6 @@ python -m pytest -q
 
 ## Tech stack
 Python · TensorFlow / Keras · gensim (Word2Vec) · Hugging Face Datasets · seqeval · NumPy · pytest
+
+## License
+MIT, see [LICENSE](LICENSE).
