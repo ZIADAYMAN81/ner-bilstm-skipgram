@@ -15,7 +15,7 @@ A named entity recogniser that finds **people, organisations, locations and othe
 | BiLSTM, words only (original coursework design) | 0.657 | 0.718 | 0.686 |
 | **BiLSTM + word-shape features** | **0.761** | **0.803** | **0.781** |
 
-Adding word-shape features raised entity F1 by **9.5 points**, with the largest gains on people (0.75 → 0.85) and locations (0.72 → 0.82). Both models were trained on the same machine with identical settings (seed 42, early stopping on validation loss). Full per-entity reports are in [`results/`](results/).
+Adding word-shape features raised entity F1 by **9.5 points**, with gains on every type: most on other names (0.55 → 0.70), then locations (0.72 → 0.82) and people (0.75 → 0.85). Both models were trained on the same machine with identical settings (seed 42, early stopping on validation loss). Full per-entity reports are in [`results/`](results/).
 
 ## How it works
 1. **Data:** CoNLL-2003 (14,041 training, 3,250 validation and 3,453 test sentences; 9 IOB2 tags), loaded from a Parquet mirror because recent `datasets` releases no longer run the original loading script.
