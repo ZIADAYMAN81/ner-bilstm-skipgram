@@ -6,13 +6,7 @@
 
 A named entity recogniser that finds **people, organisations, locations and other names** in English text. It is trained on the **CoNLL-2003** benchmark with word embeddings learned from scratch (Skip-gram Word2Vec) and a two-layer **bidirectional LSTM** tagger in TensorFlow/Keras.
 
-```text
-$ python -m ner.predict "Mohamed Salah scored twice for Liverpool against Manchester United at Anfield."
-PER   Mohamed Salah
-ORG   Liverpool
-ORG   Manchester United
-LOC   Anfield
-```
+![The model marks Mohamed Salah as a person, Liverpool and Manchester United as organisations and Anfield as a place. Word-shape features raise the F1 score from 0.69 to 0.78](docs/results.png)
 
 ## Results (CoNLL-2003 test set, entity-level, seqeval)
 
